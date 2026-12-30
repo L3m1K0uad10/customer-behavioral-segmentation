@@ -17,6 +17,7 @@ This Online Retail II data set contains all the transactions occurring for a UK-
 
 | columns | types | descriptions |
 | --- | --- | --- |
+| InvoiceNo | Nominal | Invoice number. A 6-digit integral number uniquely assigned to each transaction. If this code starts with the letter 'c', it indicates a cancellation. |
 | StockCode | Nominal | Product (item) code. A 5-digit integral number uniquely assigned to each distinct product. |
 | Description | Nominal | Product (item) name |
 | Quantity | Numeric | The quantities of each product (item) per transaction. |
